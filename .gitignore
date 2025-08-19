@@ -1,0 +1,18 @@
+# compiled output
+/dist
+/node_modules
+/build
+
+# OS
+.DS_Store
+
+# dotenv environment variable files
+.env
+.env.development
+.env.test
+.env.staging
+.env.production
+
+# temp directory
+.temp
+.tmp
